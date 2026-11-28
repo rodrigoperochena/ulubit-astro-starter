@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.1 = 2-26-11-29
+
+### Fixed 
+
+- Updated `@ulubit/ui` to `0.1.7` to resolve peer dependency compatibility with `@ulubit/foundations` 0.2.x.
+
 ## 0.2.0 - 2026-11-28
 
 ### Changed
