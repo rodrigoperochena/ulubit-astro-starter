@@ -1,8 +1,8 @@
-# <img alt="UluBit logo" src="https://ulubit.com/favicon.svg" width="28"> UluBit Astro Starter [![Version](https://img.shields.io/github/v/release/rodrigoperochena/ulubit-astro-starter?label=version&color=2b7fff)](https://github.com/rodrigoperochena/ulubit-astro-starter/releases)
+# <img alt="UluBit logo" src="https://ulubit.com/favicon.svg" width="28"> UluBit Astro Starter [![Version](https://img.shields.io/github/v/release/ulubit/astro-starter?label=version&color=2b7fff)](https://github.com/ulubit/astro-starter/releases)
 
-A small Astro starter for building consistent, maintainable websites using UluBit's shared design foundations, components, and project conventions.
+A simple opinionated starter built with [Astro](https://astro.build/) for building consistent, maintainable websites using UluBit's shared design foundations, components, and project conventions.
 
-[Documentation](https://docs.ulubit.com/) · [Live demo](https://ulubit-starter.netlify.app/) · [Changelog](./CHANGELOG.md)
+[Documentation](https://docs.ulubit.com/) · [Live demo](https://starter.ulubit.com/) · [Releases](https://github.com/ulubit/astro-starter/releases)
 
 ## What's included
 
@@ -18,10 +18,10 @@ A small Astro starter for building consistent, maintainable websites using UluBi
 
 ## Getting started
 
-[Create a repository from this template](https://github.com/rodrigoperochena/ulubit-astro-starter/generate) or use the Astro CLI:
+[Create a repository from this template](https://github.com/ulubit/astro-starter/generate) or use the Astro CLI:
 
 ```bash
-pnpm create astro@latest --template rodrigoperochena/ulubit-astro-starter
+pnpm create astro@latest --template ulubit/astro-starter
 ```
 
 Install dependencies and start the development server:
