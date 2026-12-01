@@ -1,6 +1,6 @@
 # <img alt="UluBit logo" src="https://ulubit.com/favicon.svg" width="28"> UluBit Astro Starter [![Version](https://img.shields.io/github/v/release/ulubit/astro-starter?label=version&color=2b7fff)](https://github.com/ulubit/astro-starter/releases)
 
-A simple opinionated starter built with [Astro](https://astro.build/) for building consistent, maintainable websites using UluBit's shared design foundations, components, and project conventions.
+A simple opinionated [Astro](https://astro.build/) starter for building consistent, maintainable websites using UluBit's shared design foundations, components, and project conventions.
 
 [Documentation](https://docs.ulubit.com/) · [Live demo](https://starter.ulubit.com/) · [Releases](https://github.com/ulubit/astro-starter/releases)
 
