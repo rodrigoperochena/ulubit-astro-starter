@@ -3,15 +3,21 @@ import type { NavigationLinks } from '@/types'
 
 interface Props {
   navigationLinks: NavigationLinks
+  label: string
+  class?: string
 }
 
-const { navigationLinks } = Astro.props
+const { 
+  navigationLinks,
+  label,
+  class: className
+} = Astro.props
 
 const currentPath = Astro.url.pathname
 ---
 <nav
-  class="navigation"
-  aria-label="primary"
+  class:list={["navigation", className]}
+  aria-label={label}
   data-navigation
 >
   <ul class:list={["navigation-list", "no-bullets"]}>
@@ -26,6 +32,8 @@ const currentPath = Astro.url.pathname
         </a>
       </li>
     ))}
+
+    <slot name="end" />
   </ul>
 </nav>
 
