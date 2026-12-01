@@ -3,31 +3,35 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import { siteConfig } from "@/site.config";
 import { ButtonLink } from "@ulubit/ui";
 import GithubIcon from "@/assets/github.svg"
+import DocsIcon from "@/assets/docs.svg"
 
 const title = siteConfig.title
 const description = siteConfig.description
 const bodyClass = "page-home"
+const heading = siteConfig.brand.name
+const intro = "A simple Astro theme for building consistent, maintainable websites using UluBit's shared tools and conventions."
 ---
 <BaseLayout {title} {description} {bodyClass}>
   <main id="main-content">
     <section class="hero">
       <div class="container">
         <div class="hero-copy">
-          <h1 class="heading">{title}</h1>
-          <p class="description">{description}</p>
+          <h1 class="heading">{heading}</h1>
+          <p class="intro">{intro}</p>
         </div>
         <div class="hero-cta">
           <ButtonLink href="https://docs.ulubit.com">
+            <DocsIcon slot={"start"} />
             Read the docs
           </ButtonLink>
 
           <ButtonLink
-            href="https://github.com/rodrigoperochena/ulubit-astro-starter"
+            href={`${siteConfig.socials.github.url}/astro-starter`}
             target="_blank" rel="noopener noreferrer"
             variant="secondary"
           >
             <GithubIcon slot={"start"} />
-            View on Github
+            View on {siteConfig.socials.github.label}
           </ButtonLink>
         </div>
       </div>
@@ -67,14 +71,15 @@ const bodyClass = "page-home"
 
   h1 {
     font-size: var(--step-5);
+    font-weight: var(--font-bold);
     line-height: 1.2;
-    max-width: 30ch;
-    width: margin-inline;
+    max-width: 22ch;
+    margin-inline: auto;
   }
   
-  .description {
+  .intro {
     font-size: var(--step-1);
-    max-width: 65ch;
+    max-width: 48ch;
     line-height: var(--phi);
     margin-top: var(--space-m);
 
