@@ -7,9 +7,9 @@ export interface Address {
 }
 
 export interface Contact {
-  email: string;
+  email?: string;
 
-  phone: {
+  phone?: {
     value: string;
     display: string;
   };
@@ -18,7 +18,7 @@ export interface Contact {
 export interface Brand {
   name: string
   shortName: string
-  legalName: string
+  legalName?: string
   tagline?: string
 }
 
@@ -44,7 +44,7 @@ export interface SiteConfig {
 		options: Intl.DateTimeFormatOptions;
 	};
   
-  contact: Contact
+  contact?: Contact
   address?: Address
   
   socials?: {
@@ -52,6 +52,7 @@ export interface SiteConfig {
     facebook?: SocialLink
     youtube?: SocialLink
     twitter?: SocialLink
+    github?: SocialLink
   }
   
   author: string | null;

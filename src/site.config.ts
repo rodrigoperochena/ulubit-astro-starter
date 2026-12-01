@@ -2,20 +2,19 @@ import type { NavigationLinks, SiteConfig } from "./types";
 
 export const siteConfig = {
   // used in astro.config.ts
-  url: "https://example.com",
+  url: "https://starter.ulubit.com",
 
   // Meta property, found in src/components/BaseHead.astro
 	brand: {
     name: "UluBit Astro Starter",
     shortName: "UluBit",
-    legalName: "UluBit inc",
     tagline: "Web systems that make businesses easier to run."
   },
 
   // Used to construct the meta title property found in src/components/BaseHead.astro
-  title: "A small base Astro starter for building maintainable sites",
+  title: "A simple Astro starter",
   // Used as the default description meta property
-  description: "A practical Astro starter for building consistent, maintainable websites with UluBit foundations, UI components, and shared project conventions.",
+  description: "An open-source Astro template based on UluBit's project structure, design foundations, UI components and development conventions.",
 
   // HTML lang property, found in src/layouts/BaseLayout.astro
   lang: "en-US",
@@ -42,7 +41,7 @@ export const siteConfig = {
   },
   
   address: {
-    street: "123 Main Street",
+    street: "222 Jl. Buana Sari",
     city: "Uluwatu",
     region: "Bali",
     postalCode: "80361",
@@ -50,27 +49,11 @@ export const siteConfig = {
   },
   
   socials: {
-    instagram: {
-      label: "Instagram",
-      url: "https://instagram.com/username",
-      handle: "username"
+    github: {
+      label: "GitHub",
+      url: "https://github.com/ulubit",
+      handle: "github"
     },
-    
-    facebook: {
-      label: "Facebook",
-      url: "https://facebook.com/username",
-    },
-
-    youtube: {
-      label: "Youtube",
-      url: "https://youtube.com/username",
-    },
-    
-    twitter: {
-      label: "Twitter",
-      url: "https://x.com/username",
-      handle: "@username"
-    }
   },
 
   author: "UluBit",

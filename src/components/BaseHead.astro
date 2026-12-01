@@ -22,7 +22,7 @@ const ogImageUrl = new URL(ogImage ? ogImage : "/og-image.jpg", Astro.site).href
 <Analytics />
 
 <!-- Essential Metadata -->
-<title>{title} | { siteConfig.brand.name }</title>
+<title>{title} | { siteConfig.brand.shortName }</title>
 <meta name="description" content={description} />
 <meta name="author" content={siteConfig.author} />
 
@@ -63,5 +63,5 @@ const ogImageUrl = new URL(ogImage ? ogImage : "/og-image.jpg", Astro.site).href
 <link rel="manifest" href="/site.webmanifest" />
 
 <!-- Fonts -->
-<Font cssVariable="--font-fira-sans" preload />
-<Font cssVariable="--font-jetbrains-mono" />
+<Font cssVariable="--font-bricolage" preload />
+<Font cssVariable="--font-jetbrains-mono" preload />

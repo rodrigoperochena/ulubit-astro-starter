@@ -12,14 +12,15 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.fontsource(),
-      name: 'Fira Sans',
-      cssVariable: '--font-fira-sans',
-      weights: [200, 300, 400, 500, 600, 700]
+      name: 'Bricolage Grotesque',
+      cssVariable: '--font-bricolage',
+      weights: ["200 800"]
     },
     {
       provider: fontProviders.fontsource(),
       name: 'JetBrains Mono',
       cssVariable: '--font-jetbrains-mono',
+      weights: ["200 700"]
     }
   ],
 
